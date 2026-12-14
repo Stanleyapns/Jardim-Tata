@@ -1,0 +1,3 @@
+O Jardim de Tata — V2 prévia jogável.
+Abra index.html ou publique todos os arquivos na raiz do GitHub Pages.
+Esta edição reaproveita os cinco capítulos da V1 e troca cenários e sprites, inclui Lylo, rega da chuva e teclado. Não é a edição completa planejada.
